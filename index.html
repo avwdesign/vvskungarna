@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VVS KUNGARNA | Ventilation och VVS-service</title>
+<meta name="description" content="VVS KUNGARNA underhåller ventilations- och VVS-system. Fasta priser och bokning online.">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<p class="demo-bar">Demosajt: VVS KUNGARNA är ett påhittat företag. Priser, namn, siffror och kontaktuppgifter är exempel.</p>
+
+<!-- IKONER: ritas en gång här och återanvänds med <use href="#i-namn"> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-fan" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M12 10c0-4 1-7 4-7 2 0 2 3 0 5-1 1-2 2-4 2zM14 12c4 0 7 1 7 4 0 2-3 2-5 0-1-1-2-2-2-4zM12 14c0 4-1 7-4 7-2 0-2-3 0-5 1-1 2-2 4-2zM10 12c-4 0-7-1-7-4 0-2 3-2 5 0 1 1 2 2 2 4z"/></symbol>
+ <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></symbol>
+ <symbol id="i-duct" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M8 7v10M16 7v10"/></symbol>
+ <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 17a8 8 0 1116 0"/><path d="M12 17l4-5"/></symbol>
+ <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6 6 10a6 6 0 01-12 0c0-4 6-10 6-10z"/></symbol>
+ <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M9 15l2 2 4-4"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 00-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol>
+</svg>
+
+<!-- MENY -->
+<header>
+ <div class="wrap nav">
+  <a href="#top" class="logo"><svg class="i"><use href="#i-fan"/></svg>VVS KUNGARNA</a>
+  <button class="tg" aria-expanded="false" aria-controls="menu">Meny</button>
+  <ul id="menu">
+   <li><a href="#tjanster">Tjänster</a></li>
+   <li><a href="#arbeten">Våra arbeten</a></li>
+   <li><a href="#om">Om oss</a></li>
+   <li><a href="#kontakt">Kontakt</a></li>
+   <li><a href="#personal">Personal</a></li>
+   <li><a href="#boka" class="btn sm">Boka tid</a></li>
+  </ul>
+ </div>
+</header>
+
+<main id="top">
+
+<!-- STARTSIDAN: allt härifrån till kontaktsidan -->
+<div class="page" id="p-hem">
+
+<!-- HERO -->
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="tag">Lediga tider den här veckan</span>
+   <h1>Ventilation och VVS som fungerar. Hela tiden.</h1>
+   <p class="sub">VVS KUNGARNA underhåller ventilations- och VVS-system i flerbostadshus, kontor och industrilokaler. Fasta priser, tydliga rapporter och tider du bokar själv.</p>
+   <div class="cta">
+    <a href="#boka" class="btn"><svg class="i"><use href="#i-cal"/></svg>Boka tid</a>
+    <a href="#tjanster" class="btn alt">Se tjänster och priser</a>
+   </div>
+  </div>
+  <div class="panel" aria-label="Exempel på en systemrapport">
+   <h3>Systemrapport <span>Exempel</span></h3>
+   <svg class="flow" viewBox="0 0 300 70" aria-hidden="true"><path d="M0 15h120c30 0 30 20 60 20h120"/><path d="M0 35h300"/><path d="M0 55h120c30 0 30-20 60-20h120"/></svg>
+   <div class="row"><b>Luftflöde</b><span>1 240 m³/h</span><span class="ok">Godkänt</span></div>
+   <div class="row"><b>Filter</b><span>92 % kvar</span><span class="ok">Godkänt</span></div>
+   <div class="row"><b>Tryckfall</b><span>118 Pa</span><span class="ok">Godkänt</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- SIFFROR -->
+<div class="facts">
+ <div class="wrap">
+  <div><svg class="i"><use href="#i-shield"/></svg><p><b>15 år</b><span>i branschen</span></p></div>
+  <div><svg class="i"><use href="#i-check"/></svg><p><b>2 400+</b><span>utförda uppdrag</span></p></div>
+  <div><svg class="i"><use href="#i-clock"/></svg><p><b>24 timmar</b><span>jour vid akuta fel</span></p></div>
+  <div><svg class="i"><use href="#i-gauge"/></svg><p><b>Fast pris</b><span>innan vi börjar</span></p></div>
+ </div>
+</div>
+
+<!-- TJÄNSTER -->
+<section id="tjanster">
+ <div class="wrap">
+  <h2>Det här gör vi, och det här kostar det</h2>
+  <p class="lead">Vi sköter service och underhåll av fastighetens ventilation och vatten- och värmesystem. Du får alltid ett fast pris innan jobbet startar.</p>
+  <div class="grid3">
+   <article class="card"><div class="ico"><svg class="i"><use href="#i-check"/></svg></div><h3>OVK-besiktning</h3><p>Obligatorisk ventilationskontroll med protokoll och åtgärdslista.</p><span class="price">Från 2 900 kr <small>per system</small></span></article>
+   <article class="card"><div class="ico"><svg class="i"><use href="#i-filter"/></svg></div><h3>Filterbyte och service</h3><p>Byte av filter, kontroll av fläktar, remmar och spjäll.</p><span class="price">Från 1 490 kr <small>per aggregat</small></span></article>
+   <article class="card"><div class="ico"><svg class="i"><use href="#i-duct"/></svg></div><h3>Kanalrengöring</h3><p>Rengöring av ventilationskanaler för bättre luft och lägre energiförbrukning.</p><span class="price">Från 4 500 kr <small>per lägenhet eller lokal</small></span></article>
+   <article class="card"><div class="ico"><svg class="i"><use href="#i-gauge"/></svg></div><h3>Injustering</h3><p>Mätning och justering av luftflöden så att varje rum får rätt luft.</p><span class="price">Från 3 200 kr <small>per system</small></span></article>
+   <article class="card"><div class="ico"><svg class="i"><use href="#i-drop"/></svg></div><h3>VVS-service</h3><p>Radiatorer, värmesystem, pumpar, ventiler och vattenläckor.</p><span class="price">795 kr <small>per timme</small></span></article>
+   <article class="card"><div class="ico"><svg class="i"><use href="#i-cal"/></svg></div><h3>Serviceavtal</h3><p>Planerat underhåll året runt med fast månadskostnad och förtur vid fel.</p><span class="price">Från 1 190 kr <small>per månad</small></span></article>
+  </div>
+  <p class="note">Alla priser är exempelpriser inklusive moms. Material och eventuell resa tillkommer och anges alltid i offerten.</p>
+ </div>
+</section>
+
+<!-- SÅ GÅR DET TILL -->
+<section class="band">
+ <div class="wrap">
+  <h2>Så går det till</h2>
+  <p class="lead">Från bokning till rapport tar det tre steg.</p>
+  <ol class="steps">
+   <li><h3>Boka en tid</h3><p>Välj tjänst och en ledig tid i kalendern nedan. Du får en bekräftelse direkt.</p></li>
+   <li><h3>Vi kommer och utför jobbet</h3><p>Våra tekniker kommer på avtalad tid med rätt verktyg och material.</p></li>
+   <li><h3>Du får en rapport</h3><p>Du får en tydlig rapport med mätvärden, åtgärder och förslag på nästa steg.</p></li>
+  </ol>
+ </div>
+</section>
+
+<!-- BOKNING -->
+<section id="boka">
+ <div class="wrap">
+  <h2>Boka tid</h2>
+  <p class="lead">Välj en ledig tid. Gråa tider är redan bokade. Vi besöker er vardagar mellan 08:00 och 17:00.</p>
+  <div class="book">
+   <div class="box">
+    <div class="cal-top">
+     <strong id="range"></strong>
+     <div><button type="button" id="prev" aria-label="Föregående vecka">‹</button><button type="button" id="next" aria-label="Nästa vecka">›</button></div>
+    </div>
+    <div id="cal"></div>
+    <div class="legend"><span>Ledig: blå ram</span><span>Upptagen: genomstruken</span></div>
+   </div>
+   <form class="box" id="bf" novalidate>
+    <div class="picked" id="valt">Ingen tid vald</div>
+    <div class="f"><label for="bs1">Tjänst</label>
+     <select id="bs1" name="service" data-v="req"><option value="">Välj tjänst</option><option>OVK-besiktning</option><option>Filterbyte och service</option><option>Kanalrengöring</option><option>Injustering</option><option>VVS-service</option><option>Serviceavtal</option></select><span class="err"></span></div>
+    <div class="f"><label for="bn">Namn</label><input id="bn" name="name" data-v="req" autocomplete="name"><span class="err"></span></div>
+    <div class="f"><label for="bt">Telefon</label><input id="bt" name="tel" type="tel" data-v="tel" autocomplete="tel"><span class="err"></span></div>
+    <div class="f"><label for="be">E-post</label><input id="be" name="email" type="email" data-v="email" autocomplete="email"><span class="err"></span></div>
+    <div class="f"><label for="ba">Adress för besöket</label><input id="ba" name="addr" data-v="req" autocomplete="street-address"><span class="err"></span></div>
+    <button class="btn" type="submit">Bekräfta bokning</button>
+    <p class="st" id="bst" role="status"></p>
+   </form>
+  </div>
+ </div>
+</section>
+
+<!-- ARBETEN -->
+<section id="arbeten" class="band">
+ <div class="wrap">
+  <h2>Några av våra arbeten</h2>
+  <p class="lead">Exempel på uppdrag vi har utfört. Byt ut illustrationerna mot riktiga foton när kunden har några.</p>
+  <div class="gal">
+   <figure><img src="images/arbete-ventilation.svg" width="300" height="220" alt="Ventilationskanaler" loading="lazy"><figcaption><b>Ventilation, kontorshus</b>Nytt filter och injustering av 12 aggregat.</figcaption></figure>
+   <figure><img src="images/arbete-vvs.svg" width="300" height="220" alt="Rörsystem" loading="lazy"><figcaption><b>VVS, flerbostadshus</b>Byte av stamventiler och trycktest.</figcaption></figure>
+   <figure><img src="images/arbete-filter.svg" width="300" height="220" alt="Filterbank" loading="lazy"><figcaption><b>Filterbyte, industri</b>Sex filtersektioner bytta på en förmiddag.</figcaption></figure>
+   <figure><img src="images/arbete-varmecentral.svg" width="300" height="220" alt="Värmecentral" loading="lazy"><figcaption><b>Värmecentral, skola</b>Service och ny pump till värmesystemet.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<!-- OM OSS -->
+<section id="om">
+ <div class="wrap about">
+  <div>
+   <h2>Om VVS KUNGARNA</h2>
+   <p>VVS KUNGARNA grundades 2011 av tekniker som ville göra fastighetsunderhåll enklare: tydliga priser, rätt åtgärd första gången och en rapport man faktiskt förstår.</p>
+   <p>Idag är vi ett team på tolv personer med ventilationstekniker och VVS-montörer. Vi arbetar åt bostadsrättsföreningar, fastighetsägare och företag.</p>
+   <h3 style="margin-top:2rem">Vanliga frågor</h3>
+   <details><summary>Hur ofta behöver ventilationen kontrolleras?</summary><p>Det beror på byggnadens typ. Många byggnader ska ha en OVK-besiktning vart tredje till sjätte år. Vi hjälper dig att se vad som gäller hos dig.</p></details>
+   <details><summary>Kan jag få ett fast pris?</summary><p>Ja. Efter en kort genomgång får du en offert med fast pris innan vi påbörjar arbetet.</p></details>
+   <details><summary>Vad gör jag vid ett akut fel?</summary><p>Ring vårt jourtelefonnummer. Vi svarar dygnet runt och skickar en tekniker så snart vi kan.</p></details>
+  </div>
+  <ul class="chk">
+   <li><svg class="i"><use href="#i-shield"/></svg><span><b>Utbildade tekniker</b><br>Certifierade och återkommande utbildade.</span></li>
+   <li><svg class="i"><use href="#i-shield"/></svg><span><b>Försäkrade och godkända för F-skatt</b><br>Du är trygg om något går fel.</span></li>
+   <li><svg class="i"><use href="#i-check"/></svg><span><b>Egenkontroll och rapport</b><br>Varje uppdrag dokumenteras.</span></li>
+   <li><svg class="i"><use href="#i-clock"/></svg><span><b>Jour dygnet runt</b><br>Även helger och nätter.</span></li>
+  </ul>
+ </div>
+</section>
+
+</div><!-- slut på startsidan -->
+
+<!-- KONTAKTSIDAN: egen sida utan hero. "hidden" döljer den från början -->
+<div class="page" id="p-kontakt" hidden>
+<section id="kontakt" class="band">
+ <div class="wrap contact">
+  <div class="info">
+   <h2>Kontakta oss</h2>
+   <p class="lead">Fråga om pris, serviceavtal eller något annat. Vi svarar inom en arbetsdag.</p>
+   <div><svg class="i"><use href="#i-phone"/></svg><p><b>Telefon</b><span><a href="tel:+4680000000">08-000 00 00</a></span></p></div>
+   <div><svg class="i"><use href="#i-mail"/></svg><p><b>E-post</b><span><a href="mailto:info@vvskungarna.example">info@vvskungarna.example</a></span></p></div>
+   <div><svg class="i"><use href="#i-pin"/></svg><p><b>Adress</b><span>Industrivägen 8, 111 22 Stockholm</span></p></div>
+   <div><svg class="i"><use href="#i-clock"/></svg><p><b>Öppettider</b><span>Vardagar 07:00 till 17:00<br>Jour dygnet runt</span></p></div>
+  </div>
+  <form class="box" id="cf" novalidate>
+   <div class="f"><label for="cn">Namn</label><input id="cn" name="name" data-v="req" autocomplete="name"><span class="err"></span></div>
+   <div class="f"><label for="ce">E-post</label><input id="ce" name="email" type="email" data-v="email" autocomplete="email"><span class="err"></span></div>
+   <div class="f"><label for="cm">Meddelande</label><textarea id="cm" name="msg" rows="5" data-v="msg"></textarea><span class="err"></span></div>
+   <button class="btn" type="submit">Skicka meddelande</button>
+   <p class="st" id="cst" role="status"></p>
+  </form>
+ </div>
+</section>
+</div><!-- slut på kontaktsidan -->
+
+<!-- PERSONALSIDAN: inloggning för anställda, och portalen när man är inloggad -->
+<div class="page" id="p-personal" hidden>
+ <section class="band">
+  <div class="wrap">
+
+   <div id="sl" class="slbox">
+    <form class="box" id="slf" novalidate>
+     <h2>Personalinloggning</h2>
+     <p class="lead">Bara för anställda. Här ser du bokade jobb, vad som behövs, problem och fakturor.</p>
+     <div class="f"><label for="sle">E-post</label><input id="sle" type="email" data-v="email" autocomplete="username"><span class="err"></span></div>
+     <div class="f"><label for="slp">Lösenord</label><input id="slp" type="password" data-v="req" autocomplete="current-password"><span class="err"></span></div>
+     <button class="btn" type="submit">Logga in</button>
+     <p class="st bad" id="sls" role="alert"></p>
+     <p class="hint"><b>Demokonton</b> (lösenord: demo123)<br>
+      <button type="button" class="link" data-sfill="chef@vvskungarna.example">Fyll i som chef</button>
+      <button type="button" class="link" data-sfill="tekniker@vvskungarna.example">Fyll i som tekniker</button></p>
+    </form>
+   </div>
+
+   <div id="sa" hidden>
+    <div class="sbar"><h2>Personalportal</h2><div class="who"><span id="swho"></span><button type="button" class="btn alt sm" id="sout">Logga ut</button></div></div>
+    <div class="stats" id="stats"></div>
+    <div class="tabs" role="group" aria-label="Filtrera jobb">
+     <button type="button" data-sf="alla" aria-pressed="true">Alla</button>
+     <button type="button" data-sf="bokad" aria-pressed="false">Bokade</button>
+     <button type="button" data-sf="pagar" aria-pressed="false">Pågår</button>
+     <button type="button" data-sf="utfort" aria-pressed="false">Utförda</button>
+     <button type="button" data-sf="fakturerad" aria-pressed="false">Fakturerade</button>
+     <button type="button" data-sf="problem" aria-pressed="false">Problem</button>
+    </div>
+    <div id="slist"></div>
+    <p class="note"><button type="button" class="link" id="sreset">Nollställ demon</button> Webbokningar från startsidan hamnar här som "Bokad".</p>
+   </div>
+
+  </div>
+ </section>
+</div><!-- slut på personalsidan -->
+</main>
+
+<footer>
+ <div class="wrap">
+  <a href="#top" class="logo"><svg class="i"><use href="#i-fan"/></svg>VVS KUNGARNA</a>
+  <p>Org.nr 556000-0000 · Innehar F-skattsedel</p>
+  <p>&copy; <span id="y">2026</span> VVS KUNGARNA AB. Demosida med exempeldata.</p>
+ </div>
+</footer>
+
+<!-- FAKTURAN: visas ovanpå sidan och skrivs ut för sig -->
+<div id="inv" hidden></div>
+
+</body>
+</html>
