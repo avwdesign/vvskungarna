@@ -278,3 +278,13 @@ footer :focus-visible{outline-color:#5aa8f5}
 @media(max-width:520px){.irow{grid-template-columns:1fr 60px 80px 32px}.inv-head{flex-direction:column}.inv-paper{padding:1.2rem}}
 @media print{body>*:not(#inv){display:none!important}#inv{position:static;padding:0;background:#fff}.inv-tools{display:none}.inv-paper{border:0;padding:0}}
 [tabindex="-1"]:focus{outline:none}
+
+/* Mycket små telefoner (t.ex. 320 px breda): krymp loggan och menyknappen lite så att allt får plats på en rad */
+@media(max-width:380px){
+ .nav{gap:.4rem}
+ .nav-end{gap:.35rem}
+ .logo{font-size:.92rem;gap:.35rem}
+ .logo .i{width:22px;height:22px}
+ .lang{font-size:.82rem;padding:.5rem 0}
+ .tg{padding:.4rem .6rem}
+}
