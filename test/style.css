@@ -322,3 +322,6 @@ header { border-top: 4px solid var(--blue); }
   #menu { gap: .9rem; }
   .nav-cta { border-radius: 4px; }
 }
+
+/* MENYN stannar inte kvar: den scrollar bort med sidan */
+header { position: relative; }
