@@ -314,3 +314,11 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.02em; }
 @media (min-width: 860px) {
   #tjanster .card { grid-template-columns: 15rem 1fr 13rem 12rem; gap: 1.5rem; align-items: center; }
 }
+
+/* SIDHUVUD (eget för VVS): blå linje överst och menyval åtskilda med snedstreck */
+header { border-top: 4px solid var(--blue); }
+@media (min-width: 1000px) {
+  #menu li + li::before { content: "/"; color: #b8c6d4; margin-right: .9rem; }
+  #menu { gap: .9rem; }
+  .nav-cta { border-radius: 4px; }
+}
