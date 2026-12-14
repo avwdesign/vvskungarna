@@ -288,3 +288,7 @@ footer :focus-visible{outline-color:#5aa8f5}
  .lang{font-size:.82rem;padding:.5rem 0}
  .tg{padding:.4rem .6rem}
 }
+
+/* MENYN: scrollar bort med sidan (på mobilen finns knapparna i raden längst ner). Blå linje överst. */
+header{position:relative;border-top:4px solid var(--blue)}
+html{scroll-padding-top:1rem}
