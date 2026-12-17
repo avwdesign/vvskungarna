@@ -28,7 +28,7 @@
 </script>
 </head>
 <body id="top">
-<p class="demo-bar">Demo: påhittat företag med exempelpriser. <a href="https://avwdesign.github.io/sv/">Byggd av AvW Design</a></p>
+<p class="demo-bar">Demosajt: VVS KUNGARNA är ett påhittat företag. Priser, namn och kontaktuppgifter är exempel. <a href="https://avwdesign.github.io/sv/">Byggd av AvW Design</a></p>
 <a href="#main" class="skip">Hoppa till innehållet</a>
 
 <!-- IKONER: ritas en gång här och återanvänds med <use href="#i-namn"> -->
@@ -55,8 +55,8 @@
  <nav class="wrap nav" aria-label="Huvudmeny">
   <a href="#top" class="logo"><svg class="i" aria-hidden="true"><use href="#i-fan"/></svg>VVS KUNGARNA</a>
   <ul id="menu">
-   <li><a href="#tjanster">Tjänster &amp; priser</a></li>
-   <li><a href="#arbeten">Arbeten</a></li>
+   <li><a href="#tjanster">Tjänster</a></li>
+   <li><a href="#arbeten">Våra arbeten</a></li>
    <li><a href="#om">Om oss</a></li>
    <li><a href="#kontakt">Kontakt</a></li>
    <li><a href="#personal">Personal</a></li>
@@ -79,39 +79,85 @@
 <section class="hero">
  <div class="wrap">
   <div>
-   <h1>Ventilation och VVS i Stockholm. <span>OVK från 2&nbsp;900&nbsp;kr.</span></h1>
-   <p class="sub">För bostadsrättsföreningar, fastighetsägare och företag. Fast pris innan vi börjar, egna tekniker och jour dygnet runt.</p>
+   <p class="eyebrow">Ventilation och VVS-service · Stockholm</p>
+   <h1>Ventilation och VVS som håller fastigheten igång</h1>
+   <p class="sub">Service, OVK-besiktning och reparationer för bostadsrättsföreningar, fastighetsägare och företag. Du får ett fast pris innan vi börjar, och en rapport som styrelsen faktiskt förstår.</p>
    <div class="cta">
     <a href="#boka" class="btn lg"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Boka tid</a>
-    <a href="#tjanster" class="btn alt lg">Se priser</a>
+    <a href="#tjanster" class="btn alt lg">Se tjänster och priser</a>
    </div>
+   <ul class="proof">
+    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Fast pris skriftligt</li>
+    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Egna tekniker, inga underentreprenörer</li>
+    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Jour dygnet runt</li>
+   </ul>
   </div>
   <figure class="panel">
-   <h2 class="ph">Rapport efter besöket <span>Exempel</span></h2>
+   <h2 class="ph">Systemrapport <span>Exempel</span></h2>
+   <svg class="flow" viewBox="0 0 300 70" aria-hidden="true"><path d="M0 15h120c30 0 30 20 60 20h120"/><path d="M0 35h300"/><path d="M0 55h120c30 0 30-20 60-20h120"/></svg>
    <div class="row"><b>Luftflöde</b><span>1 240 m³/h</span><span class="ok">Godkänt</span></div>
    <div class="row"><b>Filter</b><span>92 % kvar</span><span class="ok">Godkänt</span></div>
    <div class="row"><b>Tryckfall</b><span>118 Pa</span><span class="ok">Godkänt</span></div>
    <div class="row"><b>Spjäll, plan 2</b><span>Sitter fast</span><span class="warn">Åtgärda inom 3 mån</span></div>
-   <figcaption>Mätvärden, vad vi gjorde och vad ni bör planera, på vanlig svenska.</figcaption>
+   <figcaption>Efter varje besök får du en rapport som den här: mätvärden, vad vi gjorde och vad ni bör planera härnäst.</figcaption>
   </figure>
  </div>
 </section>
 
-<section id="tjanster" class="band">
+<!-- SIFFROR -->
+<div class="facts">
  <div class="wrap">
-  <h2>Tjänster och priser</h2>
-  <p class="lead">Exempelpriser inklusive moms. Material och resa står alltid i offerten.</p>
-  <ul class="plist">
-   <li><div><h3>OVK-besiktning</h3><p>Obligatorisk ventilationskontroll med protokoll och åtgärdslista.</p></div><span class="price">från 2 900 kr <small>per system</small></span><a href="#boka" class="more" data-svc="ovk">Boka<span class="sr"> OVK-besiktning</span></a></li>
-   <li><div><h3>Filterbyte och service</h3><p>Nya filter, koll av fläktar, remmar och spjäll.</p></div><span class="price">från 1 490 kr <small>per aggregat</small></span><a href="#boka" class="more" data-svc="filter">Boka<span class="sr"> filterbyte</span></a></li>
-   <li><div><h3>Kanalrengöring</h3><p>Renare luft och lägre energiförbrukning.</p></div><span class="price">från 4 500 kr <small>per lägenhet</small></span><a href="#boka" class="more" data-svc="kanal">Boka<span class="sr"> kanalrengöring</span></a></li>
-   <li><div><h3>Injustering</h3><p>Vi mäter och justerar så att varje rum får rätt luft.</p></div><span class="price">från 3 200 kr <small>per system</small></span><a href="#boka" class="more" data-svc="injust">Boka<span class="sr"> injustering</span></a></li>
-   <li><div><h3>VVS-service</h3><p>Radiatorer, värme, pumpar, ventiler och läckor.</p></div><span class="price">795 kr <small>per timme</small></span><a href="#boka" class="more" data-svc="vvs">Boka<span class="sr"> VVS-montör</span></a></li>
-   <li><div><h3>Serviceavtal</h3><p>Planerat underhåll året runt och förtur vid fel.</p></div><span class="price">från 1 190 kr <small>per månad</small></span><a href="#boka" class="more" data-svc="avtal">Boka<span class="sr"> genomgång av serviceavtal</span></a></li>
-  </ul>
+  <div><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg><p><b>15 år</b><span>i branschen</span></p></div>
+  <div><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><p><b>2 400+</b><span>utförda uppdrag</span></p></div>
+  <div><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><p><b>24 timmar</b><span>jour vid akuta fel</span></p></div>
+  <div><svg class="i" aria-hidden="true"><use href="#i-gauge"/></svg><p><b>Fast pris</b><span>innan vi börjar</span></p></div>
+ </div>
+</div>
+
+<!-- VILKA VI JOBBAR MED -->
+<section class="who-for">
+ <div class="wrap">
+  <h2>Vi jobbar åt</h2>
+  <p class="lead">De flesta av våra kunder ansvarar för en hel fastighet, inte bara en lägenhet. Så här hjälper vi var och en.</p>
+  <div class="grid3">
+   <article class="aud"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg><h3>Brf-styrelser</h3><p>OVK i tid, avisering till de boende innan vi kommer och en rapport ni kan visa på årsstämman.</p></article>
+   <article class="aud"><svg class="i" aria-hidden="true"><use href="#i-build"/></svg><h3>Fastighetsägare och förvaltare</h3><p>Ett serviceavtal för flera fastigheter, fast månadskostnad och förtur när något går sönder.</p></article>
+   <article class="aud"><svg class="i" aria-hidden="true"><use href="#i-tool"/></svg><h3>Kontor och industri</h3><p>Filterbyte och service tidigt eller sent, så att personal och produktion kan jobba på.</p></article>
+  </div>
  </div>
 </section>
 
+<!-- TJÄNSTER -->
+<section id="tjanster" class="band">
+ <div class="wrap">
+  <h2>Det här gör vi, och det här kostar det</h2>
+  <p class="lead">Vi sköter service och underhåll av fastighetens ventilation och vatten- och värmesystem. Du får alltid ett fast pris innan jobbet startar.</p>
+  <div class="grid3">
+   <article class="card"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></div><h3>OVK-besiktning</h3><p>Obligatorisk ventilationskontroll med protokoll och åtgärdslista.</p><span class="price">Från 2 900 kr <small>per system</small></span><a href="#boka" class="more" data-svc="ovk">Boka OVK-besiktning</a></article>
+   <article class="card"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-filter"/></svg></div><h3>Filterbyte och service</h3><p>Byte av filter, kontroll av fläktar, remmar och spjäll.</p><span class="price">Från 1 490 kr <small>per aggregat</small></span><a href="#boka" class="more" data-svc="filter">Boka filterbyte</a></article>
+   <article class="card"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-duct"/></svg></div><h3>Kanalrengöring</h3><p>Rengöring av ventilationskanaler för bättre luft och lägre energiförbrukning.</p><span class="price">Från 4 500 kr <small>per lägenhet eller lokal</small></span><a href="#boka" class="more" data-svc="kanal">Boka kanalrengöring</a></article>
+   <article class="card"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-gauge"/></svg></div><h3>Injustering</h3><p>Mätning och justering av luftflöden så att varje rum får rätt luft.</p><span class="price">Från 3 200 kr <small>per system</small></span><a href="#boka" class="more" data-svc="injust">Boka injustering</a></article>
+   <article class="card"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-drop"/></svg></div><h3>VVS-service</h3><p>Radiatorer, värmesystem, pumpar, ventiler och vattenläckor.</p><span class="price">795 kr <small>per timme</small></span><a href="#boka" class="more" data-svc="vvs">Boka VVS-montör</a></article>
+   <article class="card feat"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg></div><h3>Serviceavtal</h3><p>Planerat underhåll året runt med fast månadskostnad och förtur vid fel.</p><span class="price">Från 1 190 kr <small>per månad</small></span><a href="#boka" class="more" data-svc="avtal">Boka en genomgång</a></article>
+  </div>
+  <p class="note">Alla priser är exempelpriser inklusive moms. Material och eventuell resa tillkommer och anges alltid i offerten.</p>
+ </div>
+</section>
+
+<!-- SÅ GÅR DET TILL -->
+<section>
+ <div class="wrap">
+  <h2>Så går det till</h2>
+  <p class="lead">Från bokning till rapport i tre steg.</p>
+  <ol class="steps">
+   <li><h3>Boka en tid</h3><p>Välj tjänst och en ledig tid nedan. Vi bekräftar via e-post eller telefon inom en arbetsdag.</p></li>
+   <li><h3>Vi utför jobbet</h3><p>Våra tekniker kommer på avtalad tid med rätt verktyg och material. Du får ett fast pris innan vi börjar.</p></li>
+   <li><h3>Du får en rapport</h3><p>Mätvärden, vad vi gjorde och vad ni bör planera härnäst, på vanlig svenska.</p></li>
+  </ol>
+ </div>
+</section>
+
+<!-- BOKNING -->
 <section id="boka" class="band">
  <div class="wrap">
   <h2>Boka tid</h2>
@@ -145,12 +191,8 @@
  </div>
 </section>
 
-
-
-</div><!-- slut på startsidan -->
-
-<div class="page" id="p-arbeten" hidden>
-<section id="arbeten" class="band">
+<!-- ARBETEN -->
+<section id="arbeten">
  <div class="wrap">
   <h2>Några av våra arbeten</h2>
   <p class="lead">Exempel på uppdrag. På den riktiga sajten är det företagets egna foton.</p>
@@ -162,9 +204,8 @@
   </div>
  </div>
 </section>
-</div>
 
-<div class="page" id="p-om" hidden>
+<!-- OM OSS -->
 <section id="om" class="band">
  <div class="wrap about">
   <div>
@@ -185,7 +226,22 @@
   </ul>
  </div>
 </section>
-</div>
+
+<!-- AVSLUTANDE CTA -->
+<section class="final">
+ <div class="wrap">
+  <div>
+   <h2>Behöver ni ett fast pris för fastigheten?</h2>
+   <p>Boka ett besök, eller ring och berätta om huset. Du får en offert innan något arbete börjar.</p>
+  </div>
+  <div class="cta">
+   <a href="#boka" class="btn lg light">Boka tid</a>
+   <a href="tel:+4680000000" class="btn lg ghost"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>08-000 00 00</a>
+  </div>
+ </div>
+</section>
+
+</div><!-- slut på startsidan -->
 
 <!-- KONTAKTSIDAN: egen sida utan hero. "hidden" döljer den från början -->
 <div class="page" id="p-kontakt" hidden>

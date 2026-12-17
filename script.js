@@ -326,7 +326,7 @@ sl.addEventListener('toggle',e=>{const id=+e.target.dataset.id;e.target.open?ope
 $('#sreset').onclick=()=>{jobs=seedJobs();saveJobs();booked.clear();openS.clear();renderStaff();draw()};
 
 /* 8. SIDOR: #kontakt och #personal visar egna sidor, alla andra länkar visar startsidan */
-const sidor={'#kontakt':'p-kontakt','#personal':'p-personal','#arbeten':'p-arbeten','#om':'p-om'};          // lägg till fler sidor här
+const sidor={'#kontakt':'p-kontakt','#personal':'p-personal'};          // lägg till fler sidor här
 function visaSida(){
  const h=location.hash,id=sidor[h]||'p-hem';
  $$('.page').forEach(p=>p.hidden=p.id!==id);   // visa en sida, dölj de andra
