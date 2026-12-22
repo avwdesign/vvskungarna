@@ -292,3 +292,9 @@ footer :focus-visible{outline-color:#5aa8f5}
 /* MENYN: scrollar bort med sidan (på mobilen finns knapparna i raden längst ner). Blå linje överst. */
 header{position:relative;border-top:4px solid var(--blue)}
 html{scroll-padding-top:1rem}
+
+/* MENYN (2026-12-22): klistrad överst, göms när man scrollar nedåt och kommer
+   fram när man scrollar uppåt. Då behöver besökaren inte scrolla hela vägen upp. */
+header { position: sticky; top: 0; transition: transform .3s ease; }
+header.is-hidden { transform: translateY(-100%); }
+@media (prefers-reduced-motion: reduce) { header { transition: none; } }
